@@ -1,4 +1,6 @@
 # AcqPath — can your agent use this content?
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-reflectme-source-acqpath-distribution-1cc07aa1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-reflectme-source-acqpath-distribution-1cc07aa1)
+
 
 Check observed content-use declarations **before AI input, RAG indexing, training or search**. AcqPath returns signed evidence of observed RSL declarations for supported URLs. It does not grant a license, establish ownership or provide legal clearance. UNKNOWN never authorizes ingestion.
 
